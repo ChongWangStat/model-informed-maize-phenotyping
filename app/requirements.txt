@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+pillow>=10
+matplotlib>=3.8
+h5py>=3.10
+torch>=2.1
+torchvision>=0.16
+ultralytics>=8.1
+segment-anything>=1.0
+streamlit>=1.36

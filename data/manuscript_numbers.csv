@@ -1,0 +1,118 @@
+macro,value,section,context
+FoundKat,13,Abstract,and evaluated against manual maize heights in two field seasons. Two published pipelines returned [13] and 69 of 232 manual-height records in 2024 and
+FoundSs,69,Abstract,against manual maize heights in two field seasons. Two published pipelines returned 13 and [69] of 232 manual-height records in 2024 and 2 and
+NRecords,232,Abstract,maize heights in two field seasons. Two published pipelines returned 13 and 69 of [232] manual-height records in 2024 and 2 and 3 of
+YFoundKat,2,Abstract,"Two published pipelines returned 13 and 69 of 232 manual-height records in 2024 and [2] and 3 of 61 in 2021, while our framework"
+YFoundSs,3,Abstract,"pipelines returned 13 and 69 of 232 manual-height records in 2024 and 2 and [3] of 61 in 2021, while our framework returned them"
+YNRecords,61,Abstract,"13 and 69 of 232 manual-height records in 2024 and 2 and 3 of [61] in 2021, while our framework returned them all. The"
+AllAllSBias,-27.5,Abstract,"in 2021, while our framework returned them all. The single-image AI prediction had bias [-27.5] cm on the 2024 records, against -3.8 cm for"
+AllAllLBias,-3.8,Abstract,"all. The single-image AI prediction had bias -27.5 cm on the 2024 records, against [-3.8] cm for the proposed longitudinal AI. Our 90% intervals"
+NPlantsPhys,34,Field images and manual reference,"overlap by three to four plants, so the six views cover four rows and [34] plants; seven plants appear in both cameras of their"
+NPlants,41,Field images and manual reference,"appear in both cameras of their row and are scored in each view, giving [41] plant views. Plant height was measured by hand on"
+NEarly,69,Field images and manual reference,"by hand on seven dates between 5 and 28 July, giving 232 plant-date records: [69] in the early period (5--10 July; plants 15--90 cm),"
+NMid,82,Field images and manual reference,"giving 232 plant-date records: 69 in the early period (5--10 July; plants 15--90 cm), [82] in the mid period (15--18 July; 26--130 cm) and"
+NLate,81,Field images and manual reference,"July; plants 15--90 cm), 82 in the mid period (15--18 July; 26--130 cm) and [81] in the late period (23--28 July; 45--181 cm). Manual"
+YNDates,5,Field images and manual reference,"Cameras were visited rather than left in place: images with manual heights exist for [5] dates (2 July, 11 July, 18 July, 30 July,"
+YDateList,"2 July, 11 July, 18 July, 30 July, 6 August",Field images and manual reference,"visited rather than left in place: images with manual heights exist for 5 dates [(2] July, 11 July, 18 July, 30 July, 6 August),"
+YNPlants,17,Field images and manual reference,"and the reference pole by tens of pixels. Of the 2021 records, 61 on [17] plants in 6 camera rows carry a recorded plant"
+YNRows,6,Field images and manual reference,"pole by tens of pixels. Of the 2021 records, 61 on 17 plants in [6] camera rows carry a recorded plant position and can"
+CrossN,42,The model,two estimates removes the plant and leaves the view: a one-way decomposition of the [42] paired differences of those 7 plants gives a persistent
+CrossPlants,7,The model,and leaves the view: a one-way decomposition of the 42 paired differences of those [7] plants gives a persistent part of 13.7 cm and
+CrossDiffPersist,13.7,The model,of the 42 paired differences of those 7 plants gives a persistent part of [13.7] cm and a per-date part of 11.7 cm (the
+CrossDiffTrans,11.7,The model,7 plants gives a persistent part of 13.7 cm and a per-date part of [11.7] cm (the difference has a standard deviation of 17.4
+CrossDiffSd,17.4,The model,"and a per-date part of 11.7 cm (the difference has a standard deviation of [17.4] cm), and halving for the two views and removing"
+TauB,9.7,The model,"halving for the two views and removing the variance the posterior already claims leaves [$\tau_b=9.7$] cm and $\tau_u=4.0$ cm, 10.5 cm together. No manual"
+TauU,4.0,The model,"two views and removing the variance the posterior already claims leaves $\tau_b=9.7$ cm and [$\tau_u=4.0$] cm, 10.5 cm together. No manual height enters this"
+TauTotal,10.5,The model,"and removing the variance the posterior already claims leaves $\tau_b=9.7$ cm and $\tau_u=4.0$ cm, [10.5] cm together. No manual height enters this estimate, and"
+TauLooLow,6.7,The model,two values unchanged. Leaving each overlapping plant out in turn moves the total between [6.7] and 11.8 cm and a bootstrap over the seven
+TauLooHigh,11.8,The model,unchanged. Leaving each overlapping plant out in turn moves the total between 6.7 and [11.8] cm and a bootstrap over the seven plants gives
+TauBootLow,4.5,The model,"11.8 cm and a bootstrap over the seven plants gives a 90% interval of [4.5] to 14.2 cm, so the quantity is identified but"
+TauBootHigh,14.2,The model,"and a bootstrap over the seven plants gives a 90% interval of 4.5 to [14.2] cm, so the quantity is identified but not precisely"
+PlantSd,8.9,The model,"would sharpen it. For comparison, decomposing the error against the manual heights themselves gives [8.9] cm between plants and 10.3 cm within a plant"
+RecordSd,10.3,The model,"decomposing the error against the manual heights themselves gives 8.9 cm between plants and [10.3] cm within a plant in 2024, and the correlation"
+AllAllPBias,-6.4,The model,"other image, which is an ablation of the prior and not a comparator (bias [-6.4] and RMSE 15.7 cm on the 2024 records, +1.8"
+AllAllPRMSE,15.7,The model,"is an ablation of the prior and not a comparator (bias -6.4 and RMSE [15.7] cm on the 2024 records, +1.8 and 12.5 cm"
+YAllPBias,+1.8,The model,"and not a comparator (bias -6.4 and RMSE 15.7 cm on the 2024 records, [+1.8] and 12.5 cm on the 2021 records). The rule"
+YAllPRMSE,12.5,The model,"a comparator (bias -6.4 and RMSE 15.7 cm on the 2024 records, +1.8 and [12.5] cm on the 2021 records). The rule is that"
+FirstAllBias,-3.6,The model,"half-normal ground, the square-root innovation and no registration prior on the pan, had bias [-3.6] and RMSE 11.4 cm on the 2024 records and"
+FirstAllRMSE,11.4,The model,"square-root innovation and no registration prior on the pan, had bias -3.6 and RMSE [11.4] cm on the 2024 records and +7.4 and 17.0"
+YFirstAllBias,+7.4,The model,"the pan, had bias -3.6 and RMSE 11.4 cm on the 2024 records and [+7.4] and 17.0 cm on the 2021 records, against -3.8"
+YFirstAllRMSE,17.0,The model,"had bias -3.6 and RMSE 11.4 cm on the 2024 records and +7.4 and [17.0] cm on the 2021 records, against -3.8 / 14.0"
+AllAllLRMSE,14.0,The model,"2024 records and +7.4 and 17.0 cm on the 2021 records, against -3.8 / [14.0] and +2.2 / 11.8 cm for the released model:"
+YAllLBias,+2.2,The model,"and +7.4 and 17.0 cm on the 2021 records, against -3.8 / 14.0 and [+2.2] / 11.8 cm for the released model: it is"
+YAllLRMSE,11.8,The model,"and 17.0 cm on the 2021 records, against -3.8 / 14.0 and +2.2 / [11.8] cm for the released model: it is the more"
+GeoScale,0.344881,Calibration,"2021 installation, and the recorded 8.5-ft distance of the 2024 installation scales this to [0.344881] cm/px. The constant has no fitted parameter, involves no"
+BootN,4000,Validation design,"the latter returned, is given a 90% interval from a paired bootstrap over plants [(4,000] resamples). Intervals for the plant's height are scored by"
+FoundEarlySs,33,"Which method sees the plants, and how well","a date only when its count-consistency rule keeps that date's image. SS-CNN returned 69: [33] of 69 early, 20 of 82 mid and 16"
+FoundMidSs,20,"Which method sees the plants, and how well","its count-consistency rule keeps that date's image. SS-CNN returned 69: 33 of 69 early, [20] of 82 mid and 16 of 81 late records,"
+FoundLateSs,16,"Which method sees the plants, and how well","date's image. SS-CNN returned 69: 33 of 69 early, 20 of 82 mid and [16] of 81 late records, and 1 of the 41"
+FoundFinalSs,1,"Which method sees the plants, and how well","of 69 early, 20 of 82 mid and 16 of 81 late records, and [1] of the 41 plant views at their final measurement."
+FoundKatPub,7,"Which method sees the plants, and how well","image whose count disagrees. Run as published, once over the finished season, KAT4IA returned [7] records and SS-CNN 50. On those 50 records SS-CNN's"
+FoundSsPub,50,"Which method sees the plants, and how well","Run as published, once over the finished season, KAT4IA returned 7 records and SS-CNN [50.] On those 50 records SS-CNN's season-long curve had bias"
+OnSsPubAllSsPubBias,-1.1,"Which method sees the plants, and how well","7 records and SS-CNN 50. On those 50 records SS-CNN's season-long curve had bias [-1.1] and RMSE 7.0 cm, against -1.4 and 9.2 cm"
+OnSsPubAllSsPubRMSE,7.0,"Which method sees the plants, and how well","SS-CNN 50. On those 50 records SS-CNN's season-long curve had bias -1.1 and RMSE [7.0] cm, against -1.4 and 9.2 cm for the longitudinal"
+OnSsPubAllLBias,-1.4,"Which method sees the plants, and how well","those 50 records SS-CNN's season-long curve had bias -1.1 and RMSE 7.0 cm, against [-1.4] and 9.2 cm for the longitudinal estimate, which had"
+OnSsPubAllLRMSE,9.2,"Which method sees the plants, and how well","records SS-CNN's season-long curve had bias -1.1 and RMSE 7.0 cm, against -1.4 and [9.2] cm for the longitudinal estimate, which had only the"
+FoundS,230,"Which method sees the plants, and how well",which had only the images up to each date. The single-image AI prediction returned [230] of the 232 records: on two early-July images its
+NFirst,41,"Which method sees the plants, and how well","because identity is carried from image to image. A plant's first sighting accounts for [41] of the 232 records, where the prior over height"
+OnSsEarlySsRMSE,16.3,"Which method sees the plants, and how well","Where SS-CNN did return a height, its error grew through the season, from RMSE [16.3] cm early to 23.2 cm mid and 50.5 cm"
+OnSsMidSsRMSE,23.2,"Which method sees the plants, and how well","a height, its error grew through the season, from RMSE 16.3 cm early to [23.2] cm mid and 50.5 cm late. Its smoothing spline"
+OnSsLateSsRMSE,50.5,"Which method sees the plants, and how well","grew through the season, from RMSE 16.3 cm early to 23.2 cm mid and [50.5] cm late. Its smoothing spline is read at its"
+OnSsMidLRMSE,10.4,"Which method sees the plants, and how well",230 cm for 125-cm plants. On the same records the longitudinal estimate had RMSE [10.4] cm in the mid period and 9.6 cm in
+OnSsLateLRMSE,9.6,"Which method sees the plants, and how well",same records the longitudinal estimate had RMSE 10.4 cm in the mid period and [9.6] cm in the late period. Figure~\ref{fig:scatter} shows every record
+AllAllSRMSE,32.7,What the longitudinal AI adds to the single-image AI,"AI prediction it builds on. The single-image AI prediction had bias -27.5 and RMSE [32.7] cm over the 2024 records it returned, against -3.8"
+OnSAllLBias,-3.8,What the longitudinal AI adds to the single-image AI,"had bias -27.5 and RMSE 32.7 cm over the 2024 records it returned, against [-3.8] and 14.1 cm for the longitudinal AI on the"
+OnSAllLRMSE,14.1,What the longitudinal AI adds to the single-image AI,"-27.5 and RMSE 32.7 cm over the 2024 records it returned, against -3.8 and [14.1] cm for the longitudinal AI on the same records"
+BootAllDRmse,-18.6,What the longitudinal AI adds to the single-image AI,"-3.8 and 14.1 cm for the longitudinal AI on the same records (RMSE difference [-18.6] cm, 90% bootstrap interval -21.7 to -15.3). The single-image"
+BootAllDRmseLo,-21.7,What the longitudinal AI adds to the single-image AI,"the longitudinal AI on the same records (RMSE difference -18.6 cm, 90% bootstrap interval [-21.7] to -15.3). The single-image shortfall grows with the plants,"
+BootAllDRmseHi,-15.3,What the longitudinal AI adds to the single-image AI,"AI on the same records (RMSE difference -18.6 cm, 90% bootstrap interval -21.7 to [-15.3).] The single-image shortfall grows with the plants, from a"
+AllEarlySBias,-15.7,What the longitudinal AI adds to the single-image AI,"-21.7 to -15.3). The single-image shortfall grows with the plants, from a bias of [-15.7] cm in the early period to -23.2 cm in"
+AllMidSBias,-23.2,What the longitudinal AI adds to the single-image AI,"with the plants, from a bias of -15.7 cm in the early period to [-23.2] cm in the mid period and -41.6 cm in"
+AllLateSBias,-41.6,What the longitudinal AI adds to the single-image AI,-15.7 cm in the early period to -23.2 cm in the mid period and [-41.6] cm in the late period. By late July the
+AllEarlyLBias,-6.6,What the longitudinal AI adds to the single-image AI,"cm plant about 40 cm below its actual top. The longitudinal AI has bias [-6.6,] -0.1 and -5.1 cm in the same periods. At"
+AllMidLBias,-0.1,What the longitudinal AI adds to the single-image AI,"plant about 40 cm below its actual top. The longitudinal AI has bias -6.6, [-0.1] and -5.1 cm in the same periods. At each"
+AllLateLBias,-5.1,What the longitudinal AI adds to the single-image AI,"40 cm below its actual top. The longitudinal AI has bias -6.6, -0.1 and [-5.1] cm in the same periods. At each plant's final"
+AllFinalSBias,-50.5,What the longitudinal AI adds to the single-image AI,"the same periods. At each plant's final measurement the single-image AI prediction has bias [-50.5] and RMSE 53.5 cm, against -9.3 and 16.4 cm"
+AllFinalSRMSE,53.5,What the longitudinal AI adds to the single-image AI,"At each plant's final measurement the single-image AI prediction has bias -50.5 and RMSE [53.5] cm, against -9.3 and 16.4 cm for the longitudinal"
+AllFinalLBias,-9.3,What the longitudinal AI adds to the single-image AI,"final measurement the single-image AI prediction has bias -50.5 and RMSE 53.5 cm, against [-9.3] and 16.4 cm for the longitudinal AI (RMSE difference"
+AllFinalLRMSE,16.4,What the longitudinal AI adds to the single-image AI,"the single-image AI prediction has bias -50.5 and RMSE 53.5 cm, against -9.3 and [16.4] cm for the longitudinal AI (RMSE difference -37.1 cm,"
+BootFinalDRmse,-37.1,What the longitudinal AI adds to the single-image AI,"RMSE 53.5 cm, against -9.3 and 16.4 cm for the longitudinal AI (RMSE difference [-37.1] cm, -42.1 to -32.4). The gain comes from what"
+BootFinalDRmseLo,-42.1,What the longitudinal AI adds to the single-image AI,"cm, against -9.3 and 16.4 cm for the longitudinal AI (RMSE difference -37.1 cm, [-42.1] to -32.4). The gain comes from what the longitudinal"
+BootFinalDRmseHi,-32.4,What the longitudinal AI adds to the single-image AI,"-9.3 and 16.4 cm for the longitudinal AI (RMSE difference -37.1 cm, -42.1 to [-32.4).] The gain comes from what the longitudinal AI adds"
+CovNinety,63,What the longitudinal AI adds to the single-image AI,"layer, the 90% posterior interval of the tip in the frame would cover only [63%] of the 2024 manual heights and 77% of the"
+YCovNinety,77,What the longitudinal AI adds to the single-image AI,"tip in the frame would cover only 63% of the 2024 manual heights and [77%] of the 2021 heights, too narrow for a hand"
+RefCovNinety,90,What the longitudinal AI adds to the single-image AI,"two components the overlapping cameras supply, the 90% interval of the plant's height covered [90%] of the 2024 records and 90% of the 2021"
+YRefCovNinety,90,What the longitudinal AI adds to the single-image AI,"the 90% interval of the plant's height covered 90% of the 2024 records and [90%] of the 2021 records (Table~\ref{tab:cover}), evenly across the 2024"
+RefCovNinetyEarly,94,What the longitudinal AI adds to the single-image AI,"2024 records and 90% of the 2021 records (Table~\ref{tab:cover}), evenly across the 2024 season [(94,] 89 and 88% in the three periods). For the"
+RefCovNinetyMid,89,What the longitudinal AI adds to the single-image AI,"records and 90% of the 2021 records (Table~\ref{tab:cover}), evenly across the 2024 season (94, [89] and 88% in the three periods). For the measurement"
+RefCovNinetyLate,88,What the longitudinal AI adds to the single-image AI,"90% of the 2021 records (Table~\ref{tab:cover}), evenly across the 2024 season (94, 89 and [88%] in the three periods). For the measurement layer, the"
+GrowthBias,-0.2,What the longitudinal AI adds to the single-image AI,"between two images, where the persistent component cancels, is estimated with a bias of [-0.2] cm and an RMSE of 8.5 cm over the"
+GrowthRMSE,8.5,What the longitudinal AI adds to the single-image AI,"component cancels, is estimated with a bias of -0.2 cm and an RMSE of [8.5] cm over the 191 consecutive pairs of 2024, and"
+GrowthN,191,What the longitudinal AI adds to the single-image AI,"with a bias of -0.2 cm and an RMSE of 8.5 cm over the [191] consecutive pairs of 2024, and its 90% interval covered"
+GrowthCov,95,What the longitudinal AI adds to the single-image AI,"8.5 cm over the 191 consecutive pairs of 2024, and its 90% interval covered [95%] of them. \begin{table}[t] \centering\footnotesize \setlength{\tabcolsep}{4pt} \caption{Coverage of the manual"
+RefCovEighty,79,What the longitudinal AI adds to the single-image AI,interval & 90% interval & Width of the 90% interval \\ \midrule 2024 & [79%] & 90% & 41.8 cm \\ 2021 & 87%
+RefWidthNinety,41.8,What the longitudinal AI adds to the single-image AI,& Width of the 90% interval \\ \midrule 2024 & 79% & 90% & [41.8] cm \\ 2021 & 87% & 90% & 43.5
+YRefCovEighty,87,What the longitudinal AI adds to the single-image AI,interval \\ \midrule 2024 & 79% & 90% & 41.8 cm \\ 2021 & [87%] & 90% & 43.5 cm \\ \bottomrule \end{tabular} \end{table}
+YRefWidthNinety,43.5,What the longitudinal AI adds to the single-image AI,& 79% & 90% & 41.8 cm \\ 2021 & 87% & 90% & [43.5] cm \\ \bottomrule \end{tabular} \end{table} \subsection{The 2021 images: sparse
+YFoundKatPub,7,The 2021 images: sparse dates and a moving frame,each more than 55 cm from the manual height; run as published they returned [7] and 1. The single-image AI prediction returned 60 of
+YFoundSsPub,1,The 2021 images: sparse dates and a moving frame,than 55 cm from the manual height; run as published they returned 7 and [1.] The single-image AI prediction returned 60 of the 61
+YFoundS,60,The 2021 images: sparse dates and a moving frame,height; run as published they returned 7 and 1. The single-image AI prediction returned [60] of the 61 records and the longitudinal AI returned
+YFirstJulThirtyBias,+9.8,The 2021 images: sparse dates and a moving frame,"its points land in the neighbours' leaves, and the estimate would follow it (bias [+9.8] cm on that date in the first version); with"
+YAllSBias,-10.3,The 2021 images: sparse dates and a moving frame,"all 2021 records the longitudinal AI has bias +2.2 and RMSE 11.8 cm, against [-10.3] and 18.5 cm for the single-image AI prediction. It"
+YAllSRMSE,18.5,The 2021 images: sparse dates and a moving frame,"records the longitudinal AI has bias +2.2 and RMSE 11.8 cm, against -10.3 and [18.5] cm for the single-image AI prediction. It is the"
+YJulElevenLBias,+9.0,The 2021 images: sparse dates and a moving frame,"than on the neighbouring dates, which lifts the longitudinal AI to a bias of [+9.0] cm and brings the single-image AI prediction, short by"
+YFinalLRMSE,10.3,The 2021 images: sparse dates and a moving frame,"date, to within 1 cm. At the final measurement the longitudinal AI has RMSE [10.3] cm against 21.7 cm for the single-image AI prediction."
+YFinalSRMSE,21.7,The 2021 images: sparse dates and a moving frame,1 cm. At the final measurement the longitudinal AI has RMSE 10.3 cm against [21.7] cm for the single-image AI prediction. The 2021 gain
+YBootAllDRmse,-6.7,The 2021 images: sparse dates and a moving frame,gain is smaller than the 2024 gain but clear of sampling uncertainty (RMSE difference [-6.7] cm on the 60 records the single-image AI prediction
+YBootAllDRmseLo,-11.0,The 2021 images: sparse dates and a moving frame,"-6.7 cm on the 60 records the single-image AI prediction returned, 90% bootstrap interval [-11.0] to -2.0). \section{Discussion}\label{sec:discussion} The first of the two questions,"
+YBootAllDRmseHi,-2.0,The 2021 images: sparse dates and a moving frame,"on the 60 records the single-image AI prediction returned, 90% bootstrap interval -11.0 to [-2.0).] \section{Discussion}\label{sec:discussion} The first of the two questions, identity, is"
+OnSsAllSsRMSE,29.6,Discussion,"in five, and given only the images to date its accuracy is gone (RMSE [29.6] cm on the 69 records it returned). The second"
+OnSsAllSsN,69,Discussion,"only the images to date its accuracy is gone (RMSE 29.6 cm on the [69] records it returned). The second question, where the tip"
+SdPost,7.4,Discussion,"the part we would recommend to others. The posterior standard deviation of the tip, [7.4] cm on average in 2024, is too narrow by"
+DailyImages,250,Discussion,"bias, which should be fixed in the channels instead. The application's run over all [250] daily images of 2024 shows both sides. At that"
+DailyOverlapTau,6.7,Discussion,"daily images of 2024 shows both sides. At that cadence the overlap implies only [6.7] cm of extra spread, from 275 plant-days of the"
+DailyOverlapPairs,275,Discussion,"sides. At that cadence the overlap implies only 6.7 cm of extra spread, from [275] plant-days of the same 7 plants, because estimates from"
+DailyOverlapPlants,7,Discussion,"overlap implies only 6.7 cm of extra spread, from 275 plant-days of the same [7] plants, because estimates from consecutive days agree more closely."
+DailyBias,-7.2,Discussion,from consecutive days agree more closely. But that run also has a bias of [-7.2] cm on the 232 records its tracks can be
+DailyN,232,Discussion,"more closely. But that run also has a bias of -7.2 cm on the [232] records its tracks can be matched to, a shortfall"
+DailyOverlapCov,72,Discussion,"be matched to, a shortfall shared by both views, and the interval then covers [72%] rather than 90%. The remedy for that part is"

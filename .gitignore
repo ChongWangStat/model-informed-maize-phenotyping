@@ -1,0 +1,8 @@
+results/
+work/
+photographs/
+__pycache__/
+*.pyc
+app/models/sam_vit_b_01ec64.pth
+app/models/PlantMod2.hdf5
+app/models/SS_CNN.hdf5
