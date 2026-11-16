@@ -1,0 +1,50 @@
+{
+ "2024": {
+  "tallest": {
+   "n": 232,
+   "bias": -9.6,
+   "rmse": 18.3,
+   "mae": 14.3
+  },
+  "weighted_median": {
+   "n": 232,
+   "bias": -22.9,
+   "rmse": 26.9,
+   "mae": 23.1
+  },
+  "proposals_per_plant": 36.0,
+  "early": {
+   "n": 69,
+   "bias": -6.2,
+   "rmse": 13.3,
+   "mae": 10.1
+  },
+  "mid": {
+   "n": 82,
+   "bias": -5.2,
+   "rmse": 15.0,
+   "mae": 11.7
+  },
+  "late": {
+   "n": 81,
+   "bias": -17.0,
+   "rmse": 23.9,
+   "mae": 20.4
+  }
+ },
+ "2021": {
+  "tallest": {
+   "n": 61,
+   "bias": 0.1,
+   "rmse": 12.4,
+   "mae": 9.4
+  },
+  "weighted_median": {
+   "n": 61,
+   "bias": -7.3,
+   "rmse": 16.4,
+   "mae": 11.5
+  },
+  "proposals_per_plant": 36.0
+ }
+}

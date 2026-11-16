@@ -108,7 +108,30 @@ Data (one row per manual-height record unless stated):
 | `detections_<year>.csv`, `per_camera_final.csv` | every plant the flat-prior ablation found; per-camera errors |
 | `manuscript_numbers.csv`, `manuscript_tables.tex` | the numbers and tables as printed in the article, for `verify.py` |
 
-## 4. Licences
+## 4. Analyses added in the revision (`revision/`)
+
+The original reported model and its estimates are unchanged. The scripts below produced the reviewer-requested results in the article, the supplement and
+the response to the reviewers; their outputs are in `revision/out/`. Run them from `revision/` (`cd revision; python <script>`).
+
+| script | needs photographs | what it gives | output |
+|---|---|---|---|
+| `rev_numbers.py` | no | bootstrap of the RMSE difference over physical plants (Sections 2.6, 3.2); the configurations that pass the two-season RMSE screen (seven of fourteen), their absolute bias averaged over the two seasons and the one chosen, and the same rule applied to one season and tested on the other (Section 2.2); Table 2 rows from the released per-record files; the model without the segmentation channel (replay with no candidates) | `rev_numbers.json`, `nosam_prior_<year>.csv` |
+| `rev_numbers2.py` | no | records with no segmentation candidate (K = 0), first sightings, posterior growth rate by period and date, effective sample size before resampling, bootstrap over cameras | `rev_numbers2.json` |
+| `rev_numbers3.py` | no | Table 2, test-time augmentation alone: the tallest box top above the observed root, one image | `rev_numbers3.json`, `boxes_only_<year>.csv` |
+| `rev_filter.py`, then `collect_live.py` | yes | the released model run again with one thing changed: no plant-pixel classifier (Table 2), Equation 3 variants and the constants one at a time (Supplementary Table S1), a wrong segmentation candidate or an omitted image-date (Supplementary Table S2) | `live/<tag>_<year>.csv`, `live_summary.json` |
+| `daily_prepare.py`, `daily_run.py`, `daily_score.py` | yes | the application's model on the 2024 images at four observation frequencies (Discussion, Supplementary Table S3) | `daily/<frequency>_<camera>.csv`, `daily/scored_<frequency>.csv`, `daily_cadence.json` |
+| `bench.py <threads>` | yes | runtime by stage (Section 2.7) | `bench_<n>threads.json` |
+
+Table numbers in sections 1 to 3 of this file and in the messages of the scripts are those of the submitted version: its
+Tables 2 and 3 are Tables 3 and 4 of the revised article, whose new Table 2 comes from the scripts above.
+
+`rev_filter.py` loads `code/final_filter_v9.py` from its source and adds three switches that are off by default, so its
+run named `base` is the released model (bias and RMSE identical to two decimals on the machine of the revision; 217 of the
+232 records of 2024 identical, the others within 0.23 cm, from floating-point differences of the segmenter between machines).
+The paired bootstrap in `code/make_paper.py` now resamples physical plants (a plant seen by two cameras is drawn with its
+records from both views).
+
+## 5. Licences
 
 The pose detector was trained by the authors on 2021 images of this camera system (AGPL-3.0 through Ultralytics).
 Segment Anything ViT-B is Meta AI's (Apache-2.0). The plant-pixel classifier and the SS-CNN classifier are those of

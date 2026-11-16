@@ -22,6 +22,7 @@ PER = [("early", "Early, 5--10 Jul", pd.Timestamp("2024-07-01"), pd.Timestamp("2
 TAGS = [("Kat", "KAT"), ("Ss", "SS"), ("L", "L"), ("P", "P"), ("S", "S"), ("KatPub", "KATpub"), ("SsPub", "SSpub")]
 METHODS = [("KAT4IA, cumulative", "KAT"), ("SS-CNN, cumulative", "SS"), ("Single-image AI prediction", "S"), ("Longitudinal AI (proposed)", "L")]
 BOOT_N, BOOT_SEED = 4000, 20260930
+PHYS = dict(pd.read_csv(DATA/"validation_stakes_2024.csv")[["uid", "plant"]].drop_duplicates().values)      # plant-view -> physical plant (2024; in 2021 a plant has one view)
 
 
 def day(d): d = pd.Timestamp(d); return f"{d.day} {d:%b}"
@@ -96,8 +97,9 @@ def varcomp(sub):
 def last_of(E): return E.sort_values("date").groupby("plant").tail(1)
 def boot(F, prefix):
     """L - S on the records the single-image AI prediction returned: difference in RMSE and in |bias|, with a 90% interval
-    from a paired bootstrap over plants (BOOT_N resamples of the plants, with replacement, all records of a drawn plant kept)."""
-    F = F[F.S.notna()]
+    from a paired bootstrap over physical plants (BOOT_N resamples of the plants, with replacement, all records of a drawn
+    plant kept; a 2024 plant seen by two cameras is drawn with its records from both views, PHYS maps a plant-view to its plant)."""
+    F = F[F.S.notna()].assign(plant=lambda V: V.plant.map(lambda u: PHYS.get(u, u)))
     def dif(V):
         eL, eS = V.L-V.manual, V.S-V.manual
         return np.sqrt((eL**2).mean())-np.sqrt((eS**2).mean()), abs(eL.mean())-abs(eS.mean())

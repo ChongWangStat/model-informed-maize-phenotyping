@@ -1,0 +1,11 @@
+{
+ "threads": 1,
+ "images": 6,
+ "detector_36_passes": 4.522463242212932,
+ "plant_mask": 21.381656448046368,
+ "sam_embedding": 26.095860958099365,
+ "filter_step": 4.277456879615784,
+ "tracked_plants_per_image": 8.833333333333334,
+ "prompts_per_image": 14.0,
+ "total": 56.27743752797445
+}
