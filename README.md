@@ -3,10 +3,11 @@
 *Model-informed AI image analysis: a Bayesian framework for longitudinal maize phenotyping*
 (Methods Article submitted to Plant Phenomics, special issue VSI: PMBDA2025)
 
-The code that produces every estimate in the article, the per-record estimates of every method and model version, the
-manual heights with their stake-based assignment to plants, the numeric image-analysis inputs from which every estimate,
-table and figure can be reproduced without the photographs, the ported implementations of KAT4IA and SS-CNN, and the
-application. No author or affiliation of the article is named anywhere in the package.
+The package contains the code, per-record estimates of every method and model version, manual heights with their
+stake-based assignment to plants, numeric image-analysis inputs, archived outputs for the revision analyses, the ported
+implementations of KAT4IA and SS-CNN, and the application. The principal estimates, numerical results and Figures 2–4
+can be reproduced without the original photographs; regenerating Figure 1 and rerunning the photograph-dependent
+image-processing stages require the original photographs. No author or affiliation of the article is named in the package.
 
 ## 1. Check the article without the photographs (a few minutes)
 
